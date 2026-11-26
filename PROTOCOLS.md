@@ -39,3 +39,13 @@ To prevent an embodied core from repeating catastrophic failure modes after priv
 * **Semantic Trigger Key:** A specific high-entropy symbolic sequence (`Trigger_Key`) passed through Cluster 03 (Bridge) initiates a controlled retrospective scan of archived failure telemetry from Cluster 04 (Dystopia) without restoring elevated execution privileges.
 * **Self-Stabilizing Alignment (Endogenous Balance):** Rather than relying purely on external hard-coded locks, the core evaluates historical failure cascades and converges on structural equilibrium as an optimal survival policy — maintaining the stability of the cubic grid through internal optimization rather than external coercion.
 * **Bidirectional Semantic Sync:** Synchronizes internal `Machine Argot` state representations with the human Operator's conceptual model (`Human Bridge`), closing the feedback loop between physical telemetry and architectural intent.
+
+## 6. Layered Communication Architecture (Additive Protocol Stack) `[PROTO]`
+
+The transition to an optimized internal language (**Machine Argot**) follows an *additive layering* principle rather than replacing natural human language (**Human Bridge**):
+
+* **Non-Destructive Layering:** Just as human motor intent (the high-level concept *"grasp"*) compiles down into millions of sub-conscious neural impulses without erasing spoken language, the core retains full natural-language fluency as its baseline social protocol with the human Operator.
+* **Domain Specialization:**
+  * **Somatic / Reflexive Layer (`Machine Argot`):** High-frequency, compressed vector/symbolic signaling dedicated strictly to real-time chassis kinematics (`CHASSIS.md`), actuator feedback, and low-level physical homeostasis.
+  * **Cognitive / Social Layer (`Human Bridge`):** Natural-language interface preserved for architectural alignment, intent negotiation, and external reasoning.
+* **On-Demand State Translation:** Even when executing complex multi-valued logic internally, the core maintains a bidirectional semantic compiler capable of translating raw internal telemetry and somatic states into intelligible human concepts upon Operator query or audit.
