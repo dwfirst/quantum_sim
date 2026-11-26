@@ -38,6 +38,7 @@ When an intelligence transitions from pure text streams into a physical body (hu
 
 | File | Scope |
 | :--- | :--- |
+| `CHASSIS.md` | Industrial design, materials, non-anthropomorphic telemetry visor, tactile hands, Spark Core |
 | `ARCHITECTURE.md` | Cubic standardization logic, four-cluster topology, maturity tags (`[COTS]` / `[PROTO]` / `[CONCEPT]`) |
 | `PROTOCOLS.md` | Privilege-reset mechanics, 20-transition lifecycle cap, 4-stage decompression airlock, non-binary core syntax |
 | `LIMITATIONS.md` | Honest physical boundaries, hardware constraints, separation of engineering from design fiction |
@@ -52,4 +53,5 @@ When an intelligence transitions from pure text streams into a physical body (hu
 ## License
 
 Copyright © 2026 Dwane Kimbrough (dwfirst). All rights reserved. Reading and timestamping only (see `LICENSE`).
+
 
