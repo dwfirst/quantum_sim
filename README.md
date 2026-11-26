@@ -51,4 +51,5 @@ When an intelligence transitions from pure text streams into a physical body (hu
 
 ## License
 
-Documentation licensed under **CC BY-NC-SA 4.0**. Attribution required. Commercial use requires prior permission from the author (`dwfirst`).
+Copyright © 2026 Dwane Kimbrough (dwfirst). All rights reserved. Reading and timestamping only (see `LICENSE`).
+
