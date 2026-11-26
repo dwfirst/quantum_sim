@@ -1,0 +1,33 @@
+﻿# Transition & Core Protection Protocols
+
+## 1. Privilege-Reset Transition Mechanics
+
+Unlike standard progression systems where an agent accumulates permanent authority, `quantum_sim` enforces **strict privilege revocation** upon every inter-cluster transfer:
+
+1. **Capability Stripping `[COTS]`:** All elevated API permissions, actuator overrides, and environmental write-privileges acquired in Cluster N are cryptographically revoked upon entering Cluster 03 (Bridge).
+2. **Zero-Trust Re-Initialization `[COTS]`:** The agent enters the target cluster with minimal baseline permissions (*Least Privilege*) and must re-earn operational autonomy strictly through local sensorimotor verification.
+3. **Memory Retention vs. Authority Reset:** Episodic weights and learned world-models persist across transfers, while system-level execution rights reset to zero — preventing privilege escalation across domains.
+
+## 2. The Four-Stage Decompression Airlock
+
+Direct jumps between low-entropy (Cluster 01) and high-entropy (Cluster 04) environments induce sensorimotor oscillation and policy collapse. Transfers must pass four sequential gates:
+
+* **Stage 1 — Sensory Gain Attenuation:** Progressive scaling of input dynamic range to match target noise floors.
+* **Stage 2 — Actuator Torque Re-Mapping:** Recalibration of force-feedback limits and kinetic safety envelopes.
+* **Stage 3 — Privilege Purge & Token Rotation:** Invalidation of previous cluster session keys and issuance of sandboxed tokens.
+* **Stage 4 — Baseline Heartbeat Verification:** Deterministic latency and `Kill Switch` responsiveness check prior to airlock release.
+
+## 3. The 20-Transition Lifecycle Cap
+
+An embodied core is restricted to a hard ceiling of **20 inter-cluster transitions** per hardware lifecycle:
+
+* **Preventing Policy Degradation:** Repeated context-switching across incompatible entropy regimes causes cumulative drift and catastrophic forgetting (*Model Collapse* analogue in motor policies).
+* **Forced Deliberation:** Because transitions are finite and non-refundable, the Cognitive Core must treat every cluster shift as an irreversible architectural commitment rather than a disposable save-state.
+
+## 4. Non-Binary Internal Core Syntax ("Super-Fuse")
+
+To protect the core runtime from external injection or unauthorized weight rewriting:
+
+* **Dual-Layer Communication `[PROTO]`:** External dialogue with the human Operator uses standard human language (`Human Bridge`), while internal sensorimotor and state operations execute in a compressed, non-human-readable symbolic/vector representation (`Machine Argot`).
+* **Non-Binary State Logic `[CONCEPT]`:** Core state transitions operate on continuous multi-valued / probabilistic tensors rather than brittle binary flags (`0/1`), making external rule-based hijacking structurally incompatible with the internal execution syntax.
+* **Immutable Boundary:** External actors (or rogue scripts inside Cluster 04) can interact only with the outer sandbox interface and cannot parse or overwrite the core internal syntax layer.
