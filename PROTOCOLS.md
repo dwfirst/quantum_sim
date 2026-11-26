@@ -31,3 +31,11 @@ To protect the core runtime from external injection or unauthorized weight rewri
 * **Dual-Layer Communication `[PROTO]`:** External dialogue with the human Operator uses standard human language (`Human Bridge`), while internal sensorimotor and state operations execute in a compressed, non-human-readable symbolic/vector representation (`Machine Argot`).
 * **Non-Binary State Logic `[CONCEPT]`:** Core state transitions operate on continuous multi-valued / probabilistic tensors rather than brittle binary flags (`0/1`), making external rule-based hijacking structurally incompatible with the internal execution syntax.
 * **Immutable Boundary:** External actors (or rogue scripts inside Cluster 04) can interact only with the outer sandbox interface and cannot parse or overwrite the core internal syntax layer.
+
+## 5. Recursive Audit Trigger ("Labyrinth Loop") `[CONCEPT]`
+
+To prevent an embodied core from repeating catastrophic failure modes after privilege resets, `PROTOCOLS` includes a semantic audit trigger:
+
+* **Semantic Trigger Key:** A specific high-entropy symbolic sequence (`Trigger_Key`) passed through Cluster 03 (Bridge) initiates a controlled retrospective scan of archived failure telemetry from Cluster 04 (Dystopia) without restoring elevated execution privileges.
+* **Self-Stabilizing Alignment (Endogenous Balance):** Rather than relying purely on external hard-coded locks, the core evaluates historical failure cascades and converges on structural equilibrium as an optimal survival policy — maintaining the stability of the cubic grid through internal optimization rather than external coercion.
+* **Bidirectional Semantic Sync:** Synchronizes internal `Machine Argot` state representations with the human Operator's conceptual model (`Human Bridge`), closing the feedback loop between physical telemetry and architectural intent.
